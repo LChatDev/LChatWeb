@@ -17,3 +17,5 @@ config.php
 /files/*
 !/files/.htaccess
 /sites/*/
+
+/examples/captcha-grid/private/config.php
