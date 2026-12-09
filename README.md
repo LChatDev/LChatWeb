@@ -17,6 +17,8 @@
 
 LChat's web frontend and PHP gateway. A separate [LChatHost](https://github.com/LChatDev/LChatHost) handles sessions, messages, files and call signaling. Guides: [русский](doc_RU.md) · [English](doc_EN.md).
 
+Bot API methods for ticket balances, gifts and transfers are implemented in LChatHost, not in this gateway. In `backend.mode=pc`, the gateway forwards `/bot-api.php` requests to the configured HTTPS host; keep the two sides' `proxy_secret` in sync. Premium remains unavailable and its purchase methods do not debit tickets.
+
 Источник компонентов интерфейса указан в [TELEGRAM_SOURCE.md](TELEGRAM_SOURCE.md). Лицензия / License: [GPL-3.0](LICENSE).
 
 ## Руководства / Guides
